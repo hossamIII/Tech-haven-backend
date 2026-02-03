@@ -39,7 +39,7 @@
     "@medusajs/ui": "4.0.25",
     "@medusajs/utils": "2.11.1",
     "@medusajs/workflows-sdk": "^2.11.1",
-    "pg": "^8.16.3"
+    "pg": "^8.18.0"
   },
   "devDependencies": {
     "@medusajs/test-utils": "2.11.1",
